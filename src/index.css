@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+};
+
+
+/* :root {
+  --primary: #F4A420;
+  --secondary: #1A1A1A;
+  --accent: #E63946;
+
+  --white: #FFFFFF;
+  --light-gray: #F7F7F7;
+  --border: #E5E7EB;
+  --text-gray: #6B7280;
+} */
