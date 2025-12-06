@@ -52,13 +52,13 @@ const Banner = () => {
             {/* LEFT ARROW */}
             <button
                 className="prev-btn absolute left-2 top-1/2 -translate-y-1/2
-                bg-orange-500 text-white 
+                bg-[#2196F3] text-white 
                   w-7 h-7 text-sm                 
                   sm:w-8 sm:h-8 sm:text-base      
                   md:w-9 md:h-9 md:text-lg        
                   lg:w-10 lg:h-10 lg:text-xl      
                   rounded-full flex items-center justify-center
-                  shadow-md hover:bg-orange-600 transition z-40"
+                  shadow-md hover:bg-[#1976D2] transition z-40"
             >
                 ❮
             </button>
@@ -66,13 +66,13 @@ const Banner = () => {
             {/* RIGHT ARROW */}
             <button
                 className="next-btn absolute right-2 top-1/2 -translate-y-1/2
-                 bg-orange-500 text-white 
+                 bg-[#2196F3] text-white 
                    w-7 h-7 text-sm
                    sm:w-8 sm:h-8 sm:text-base
                    md:w-9 md:h-9 md:text-lg
                    lg:w-10 lg:h-10 lg:text-xl
                    rounded-full flex items-center justify-center
-                   shadow-md hover:bg-orange-600 transition z-40"
+                   shadow-md hover:bg-[#1976D2] transition z-40"
             >
                 ❯
             </button>

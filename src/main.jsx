@@ -3,10 +3,16 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import { RouterProvider } from 'react-router'
 import Router from './mainRouter/Router.jsx'
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+
+// Create a client for tanstack
+const queryClient = new QueryClient();
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={Router}>
-    </RouterProvider>
+    <QueryClientProvider client={queryClient}>
+      <RouterProvider router={Router}>
+      </RouterProvider>
+    </QueryClientProvider>
   </StrictMode>,
 )
