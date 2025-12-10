@@ -4,6 +4,9 @@ import './index.css'
 import { RouterProvider } from 'react-router'
 import Router from './mainRouter/Router.jsx'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import AuthProvider from './context/AuthProvider.jsx'
+
+
 
 // Create a client for tanstack
 const queryClient = new QueryClient();
@@ -11,8 +14,10 @@ const queryClient = new QueryClient();
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>
-      <RouterProvider router={Router}>
-      </RouterProvider>
+      <AuthProvider>
+        <RouterProvider router={Router}>
+        </RouterProvider>
+      </AuthProvider>
     </QueryClientProvider>
   </StrictMode>,
 )

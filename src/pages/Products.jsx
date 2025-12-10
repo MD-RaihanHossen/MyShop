@@ -18,7 +18,7 @@ const Products = () => {
   if (error) return <p>Failed to load products!</p>;
 
   return (
-    <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
       {data?.map((item) => (
         <ProductCard key={item._id} product={item} />
       ))}

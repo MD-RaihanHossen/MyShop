@@ -10,6 +10,7 @@ import {
   FiTrendingUp,
 } from "react-icons/fi";
 import CategoryNav from "./CategoryNav";
+import { Link } from "react-router";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
@@ -75,10 +76,16 @@ const Navbar = () => {
               </span>
             </div>
 
-            <div className="hidden md:flex items-center gap-2 cursor-pointer text-[#222]">
-              <FiUser />
-              <span className="text-sm md:font-bold">Log in / Register</span>
+            <div className="hidden md:flex items-center gap-2 cursor-pointer">
+
+              <Link to={'/login'}><FiUser className="transition duration-300 text-[#222] hover:text-[#1976D2]" /></Link>
+
+              <span className="text-sm md:font-bold text-[#222]  transition duration-300">
+                <Link to="/login" className="hover:text-[#1976D2] transition duration-300">Log in</Link> <span className="md:hidden lg:inline">/</span> 
+                <Link to="/signup" className="hover:text-[#1976D2] transition duration-300 lg:ml-1 md:ml-0">Register</Link>
+              </span>
             </div>
+
           </div>
         </div>
 
